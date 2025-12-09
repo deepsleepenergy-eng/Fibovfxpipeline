@@ -1,0 +1,5 @@
+{
+  "name": "FIBO VFX Agent Pipeline",
+  "description": "Professional-grade agentic interface for Bria FIBO model control. Features JSON-native shot construction, 16-bit linear EXR workflow simulation, and continuity enforcement.",
+  "requestFramePermissions": []
+}
